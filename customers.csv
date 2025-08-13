@@ -1,0 +1,11 @@
+customer_id,name,email,phone,location,signup_date,is_premium,preferred_cuisine,total_orders,average_rating
+1,Kelly Watson,wclark@example.net,686.481.2124x75092,Ronaldshire,2020-07-24,True,Indian,5,3.6
+2,Martha Gutierrez,stephenhall@example.com,001-949-553-1925x8322,Carneyport,2022-03-22,True,Italian,7,3.9
+3,Brittany Jones,levinejoshua@example.org,5494400777,East Thomas,2024-09-15,True,Indian,3,3.4
+4,Jennifer Williams,gjuarez@example.org,279.313.8955x775,Parkside,2020-06-09,True,Chinese,3,4.2
+5,Frances Smith,sharonmccoy@example.com,001-484-560-8826x81776,Johnsonburgh,2025-03-18,False,Italian,10,3.1
+6,Michael Jackson,cameronbryant@example.org,364-594-6139x8534,Beardmouth,2020-06-15,True,Italian,5,3.7
+7,Tommy Smith,bryanmia@example.org,+1-587-672-9603x315,Brittneystad,2024-11-14,False,Italian,2,3.4
+8,Luis Miller,alisha81@example.org,(379)307-3570x37018,Robertburgh,2020-11-23,True,Indian,3,4.7
+9,Edward Ibarra,lgordon@example.net,001-721-622-2169x268,Adrianaburgh,2020-04-17,True,Chinese,4,4.0
+10,Kayla Hernandez,timothyjames@example.net,(336)943-5541x305,Freemanborough,2021-02-06,True,Italian,9,4.4
